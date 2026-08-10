@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demarce Williams | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio scaffold for Demarce Williams, Electrical Engineering student at NYU Abu Dhabi focused on robotics, autonomous systems, control, and embodied intelligence."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Demarce Williams home">
+        <span class="brand-mark">DW</span>
+        <span class="brand-text">Demarce Williams</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-menu"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="site-menu">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cv" href="#" aria-disabled="true">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Electrical Engineering @ NYU Abu Dhabi</p>
+        <h1 id="hero-title">Demarce Williams</h1>
+        <p class="focus-line">Robotics · Autonomous Systems · Control · Embodied Intelligence</p>
+        <p class="hero-summary">
+          Interested in how algorithms, sensing, control, and physical hardware come together in intelligent autonomous systems.
+        </p>
+
+        <div class="hero-meta" aria-label="Current focus areas">
+          <span class="meta-chip">Electrical Engineering</span>
+          <span class="meta-chip">Robotics</span>
+          <span class="meta-chip">Autonomy</span>
+          <span class="meta-chip">Control</span>
+        </div>
+
+        <div class="hero-actions" aria-label="Primary actions">
+          <a class="button button-primary" href="#research">View Research</a>
+          <a class="button button-secondary" href="#projects">View Projects</a>
+          <a class="button button-secondary" href="https://github.com/Demii-7" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button button-secondary" href="#" aria-disabled="true">LinkedIn</a>
+          <a class="button button-secondary" href="#" aria-disabled="true">CV</a>
+        </div>
+      </div>
+
+      <aside class="hero-visual" aria-labelledby="portrait-placeholder-title">
+        <div class="portrait-placeholder">
+          <div class="portrait-frame" aria-hidden="true"></div>
+          <p class="placeholder-label" id="portrait-placeholder-title">Portrait Placeholder</p>
+          <p class="placeholder-copy">Reserved area for a professional headshot or portrait image.</p>
+          <p class="placeholder-meta">No image added yet</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="section-kicker">01</p>
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="content-card prose-card about-card">
+        <p class="about-lead">
+          Senior Electrical Engineering student at NYU Abu Dhabi interested in intelligent physical systems, particularly robotics, autonomy, dynamics, and control.
+        </p>
+        <p>
+          Interested in how algorithms, sensing, control, and physical hardware come together in autonomous systems.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="section-heading section-heading-split">
+        <div>
+          <p class="section-kicker">02</p>
+          <h2 id="research-title">Research</h2>
+        </div>
+        <p class="section-note">Structured for future research entries.</p>
+      </div>
+
+      <div class="card-grid research-grid">
+        <article class="content-card research-card">
+          <div class="card-topline">
+            <span class="pill">Manuscript under review</span>
+            <span class="meta-text">NYU WIRELESS / NYU Tandon</span>
+          </div>
+          <h3>What Do Spectrum Prediction Models Actually Learn?</h3>
+          <p>
+            A controlled benchmark of spectrum prediction models across multiple wireless research testbeds, examining whether strong forecasting performance reflects meaningful temporal, spectral, and spatial learning and whether these models generalize across environments.
+          </p>
+          <div class="card-links">
+            <a href="#" aria-disabled="true">Code</a>
+            <a href="#" aria-disabled="true">Poster</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-split">
+        <div>
+          <p class="section-kicker">03</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <p class="section-note">Project entries will be added once project details are supplied.</p>
+      </div>
+
+      <div class="card-grid projects-grid">
+        <article class="content-card project-card placeholder-card">
+          <div class="project-image-placeholder" aria-label="Project image placeholder">Project image placeholder</div>
+          <h3>Project Title Placeholder</h3>
+          <p>Short project description will go here once project content is approved.</p>
+          <ul class="tag-list" aria-label="Project technologies placeholder">
+            <li>Technology</li>
+            <li>Technology</li>
+            <li>Technology</li>
+          </ul>
+          <div class="card-links">
+            <a href="#" aria-disabled="true">GitHub</a>
+            <a href="#" aria-disabled="true">Demo / Report</a>
+          </div>
+        </article>
+
+        <article class="content-card project-card placeholder-card">
+          <div class="project-image-placeholder" aria-label="Project image placeholder">Project image placeholder</div>
+          <h3>Awaiting Project Content</h3>
+          <p>Additional project cards can be added here without changing the section layout.</p>
+          <ul class="tag-list" aria-label="Project technologies placeholder">
+            <li>Technology</li>
+            <li>Technology</li>
+          </ul>
+          <div class="card-links">
+            <a href="#" aria-disabled="true">GitHub</a>
+            <a href="#" aria-disabled="true">Demo / Report</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="section-kicker">04</p>
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <div class="stack-list">
+        <article class="content-card timeline-card placeholder-card">
+          <div class="timeline-header">
+            <div>
+              <h3>Role Placeholder</h3>
+              <p class="meta-text">Organization Placeholder</p>
+            </div>
+            <div class="timeline-meta">
+              <p>Location Placeholder</p>
+              <p>Dates Placeholder</p>
+            </div>
+          </div>
+          <ul class="bullet-list">
+            <li>Concise experience bullet placeholder.</li>
+            <li>Concise experience bullet placeholder.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="section-heading">
+        <p class="section-kicker">05</p>
+        <h2 id="education-title">Education</h2>
+      </div>
+
+      <div class="stack-list">
+        <article class="content-card timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>New York University Abu Dhabi</h3>
+              <p class="meta-text">B.S. Electrical Engineering</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="section-kicker">06</p>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+
+      <div class="card-grid skills-grid">
+        <article class="content-card placeholder-card">
+          <h3>Programming</h3>
+          <p>Awaiting approved technologies.</p>
+        </article>
+        <article class="content-card placeholder-card">
+          <h3>Machine Learning / Scientific Computing</h3>
+          <p>Awaiting approved technologies.</p>
+        </article>
+        <article class="content-card placeholder-card">
+          <h3>Engineering / Hardware</h3>
+          <p>Awaiting approved technologies.</p>
+        </article>
+        <article class="content-card placeholder-card">
+          <h3>Development / Research Tools</h3>
+          <p>Awaiting approved technologies.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <p class="section-kicker">07</p>
+        <h2 id="publications-title">Publications</h2>
+      </div>
+
+      <div class="stack-list">
+        <article class="content-card publication-card">
+          <div class="card-topline">
+            <span class="pill">Manuscript under review</span>
+          </div>
+          <h3>What Do Spectrum Prediction Models Actually Learn?</h3>
+          <p class="meta-text">Additional publication details pending.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="section-kicker">08</p>
+        <h2 id="contact-title">Contact</h2>
+      </div>
+
+      <div class="content-card contact-card">
+        <p>
+          For research, engineering, or academic opportunities, contact details can be added here once finalized.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:dsw9740@nyu.edu">dsw9740@nyu.edu</a>
+          <a href="https://github.com/Demii-7" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="#" aria-disabled="true">LinkedIn Placeholder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
