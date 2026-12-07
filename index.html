@@ -6,7 +6,7 @@
   <title>Demarce Williams | Portfolio</title>
   <meta
     name="description"
-    content="Portfolio scaffold for Demarce Williams, Electrical Engineering student at NYU Abu Dhabi focused on robotics, autonomous systems, control, and embodied intelligence."
+    content="Demarce Williams, Electrical Engineering at NYU Abu Dhabi (May 2027). Hands-on robotics: legged-robot navigation, UAV autonomy, perception and control."
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,6 @@
         <a href="#skills">Skills</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
-        <a class="nav-cv" href="#" aria-disabled="true">CV</a>
       </div>
     </nav>
   </header>
@@ -67,16 +66,16 @@
           <a class="button button-secondary" href="#projects">View Projects</a>
           <a class="button button-link" href="https://github.com/Demii-7" target="_blank" rel="noreferrer">GitHub</a>
           <a class="button button-link" href="https://www.linkedin.com/in/demarce-williams-7d3e0m7ii/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="button button-link" href="#" aria-disabled="true">CV</a>
         </div>
       </div>
 
-      <aside class="hero-visual" aria-labelledby="portrait-placeholder-title">
-        <div class="portrait-placeholder">
-          <div class="portrait-frame" aria-hidden="true"></div>
-          <p class="placeholder-label" id="portrait-placeholder-title">Portrait</p>
-          <p class="placeholder-meta">Reserved area for a future photo</p>
-        </div>
+      <aside class="hero-visual content-card" aria-labelledby="now-title">
+        <p class="section-kicker" id="now-title">CURRENTLY</p>
+        <ul class="bullet-list">
+          <li><strong>Senior capstone:</strong> semantic 3D Gaussian Splatting for object-goal navigation on a TITA wheeled-legged robot</li>
+          <li><strong>Independent study:</strong> connecting the Aerostack2 ROS 2 framework to UAVs on the AERPAW testbed</li>
+          <li><strong>Graduating May 2027</strong>, exploring research staff and robotics engineering roles</li>
+        </ul>
       </aside>
     </section>
 
@@ -91,7 +90,7 @@
             Senior Electrical Engineering student at NYU Abu Dhabi interested in intelligent physical systems, particularly robotics, autonomy, dynamics, and control.
           </p>
           <p>
-            I am especially interested in how algorithms, sensing, control, and physical hardware come together in autonomous systems. My current research experience includes machine learning, time-series forecasting, wireless systems, and experimental evaluation, while I continue exploring where I want to specialize within robotics and autonomy.
+            I work hands-on with real robots. In my senior capstone, our team is building object-goal navigation on a TITA wheeled-legged robot with a ROS 2 stack on an NVIDIA Jetson. In an independent study with NYU Tandon, I'm connecting the Aerostack2 autonomy framework to drones on the AERPAW testbed. Before that, my NYU WIRELESS research benchmarked machine-learning forecasting models across real-world testbeds.
           </p>
           <div class="interest-row" aria-label="Current interests">
             <span class="interest-label">Current interests</span>
@@ -131,8 +130,7 @@
             <li>Model Generalization</li>
           </ul>
           <div class="card-links">
-            <a href="#" aria-disabled="true">Code</a>
-            <a href="#" aria-disabled="true">Poster</a>
+            <a href="https://github.com/Demii-7/spectrum-usage" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
         </article>
 
@@ -155,9 +153,6 @@
             </ul>
           </div>
 
-          <div class="research-asset-placeholder" aria-label="Future research asset placeholder">
-            Optional poster, result figure, or experiment diagram placeholder
-          </div>
         </aside>
       </div>
     </section>
@@ -168,53 +163,93 @@
           <p class="section-kicker">SELECTED ENGINEERING WORK</p>
           <h2 id="projects-title">Projects</h2>
         </div>
-        <p class="section-note">Selected projects spanning robotics, embedded systems, digital design, signal processing, modeling, and intelligent systems.</p>
+        <p class="section-note">Hands-on robotics on real hardware: legged and aerial robots, perception, navigation and embedded systems.</p>
       </div>
 
-      <div class="projects-empty-state" role="status" aria-live="polite">
-        <p>Selected projects are being added.</p>
-      </div>
-
-      <div class="projects-grid" aria-hidden="true" hidden>
-        <article class="content-card project-card">
-          <div class="project-media project-media-cover">
-            <div class="project-visual-placeholder" aria-label="Project visual placeholder">Project visual</div>
-          </div>
+      <div class="projects-grid">
+        <article class="content-card project-card project-card-featured">
           <div class="project-content">
-            <p class="project-category">CATEGORY</p>
-            <h3 class="project-title">Project Title</h3>
-            <p class="project-description">Two to three sentence project description.</p>
+            <p class="project-category">SENIOR CAPSTONE · IN PROGRESS</p>
+            <h3 class="project-title">Semantic 3D Gaussian Splatting for Object-Goal Navigation</h3>
+            <p class="project-description">Team of three, advised by Prof. Yi Fang and Prof. Anthony Tzes. We are building an integrated autonomous system on the TITA wheeled-legged robot that combines exploration, semantic 3D Gaussian Splatting maps, visual relocalization and vision-language goal grounding, so the robot can navigate to goals given by voice, text, image or object name. So far we have saved-map navigation, obstacle avoidance and autonomous frontier exploration running on the robot, and correspondence filtering improved relocalization success across seven test scenes.</p>
             <ul class="tag-list project-tags" aria-label="Project technologies">
-              <li>Technology</li>
-              <li>Technology</li>
+              <li>TITA</li>
+              <li>ROS 2</li>
+              <li>3D Gaussian Splatting</li>
+              <li>VLMs</li>
+              <li>NVIDIA Jetson</li>
+            </ul>
+          </div>
+        </article>
+        <article class="content-card project-card">
+          <div class="project-content">
+            <p class="project-category">ROBOTICS · NAVIGATION</p>
+            <h3 class="project-title">Navigation Stack on a TITA Wheeled-Legged Robot</h3>
+            <p class="project-description">A ROS 2 Humble navigation stack running in Docker on a Jetson: an Odin1 sensor for mapping, relocalization and odometry, A* global planning, and the NeuPAN learned local planner sending velocity commands to the robot. Tuned on the physical robot, with setup and tuning documentation.</p>
+            <ul class="tag-list project-tags" aria-label="Project technologies">
+              <li>ROS 2</li>
+              <li>Docker</li>
+              <li>Jetson</li>
+              <li>NeuPAN</li>
+              <li>A*</li>
+            </ul>
+          </div>
+        </article>
+        <article class="content-card project-card">
+          <div class="project-content">
+            <p class="project-category">AERIAL ROBOTICS · INDEPENDENT STUDY</p>
+            <h3 class="project-title">Aerostack2 on the AERPAW Drone Testbed</h3>
+            <p class="project-description">Supervised by Prof. Fraida Fund (NYU Tandon). Building an adapter so the Aerostack2 ROS 2 framework can control UAVs on AERPAW, toward multi-UAV formation and trajectory-planning experiments. Built a Dockerized Aerostack2 + MAVROS environment, flew an emulated ArduPilot drone through ROS 2, and implemented the C++ platform layer that relays its sensor data into Aerostack2.</p>
+            <ul class="tag-list project-tags" aria-label="Project technologies">
+              <li>ROS 2</li>
+              <li>C++</li>
+              <li>MAVROS</li>
+              <li>ArduPilot</li>
+              <li>Docker</li>
             </ul>
             <div class="card-links project-links" aria-label="Project links">
-              <a href="#">GitHub</a>
-              <a href="#">Report</a>
-              <a href="#">Demo</a>
-              <a href="#">Details</a>
+              <a href="https://github.com/Demii-7/aerostack2_aerpaw" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
         </article>
-
-        <article class="content-card project-card project-card-featured">
-          <div class="project-media project-media-contain">
-            <div class="project-visual-placeholder" aria-label="Project visual placeholder">Project visual</div>
-          </div>
+        <article class="content-card project-card">
           <div class="project-content">
-            <p class="project-category">CATEGORY</p>
-            <h3 class="project-title">Featured Project Title</h3>
-            <p class="project-description">Featured project layout placeholder for future approved project content.</p>
+            <p class="project-category">ROBOT VISION</p>
+            <h3 class="project-title">Vision-Based Autonomous Navigation</h3>
+            <p class="project-description">A monocular navigation system for a mobile robot that localizes with visual place recognition (SIFT, VLAD, FAISS) and plans routes over a topological graph, with no GPS, odometry or IMU. Multi-threaded, with a hierarchical finite-state controller for navigation and recovery.</p>
             <ul class="tag-list project-tags" aria-label="Project technologies">
-              <li>Technology</li>
-              <li>Technology</li>
+              <li>Python</li>
+              <li>OpenCV</li>
+              <li>FAISS</li>
+              <li>Dijkstra</li>
             </ul>
             <div class="card-links project-links" aria-label="Project links">
-              <a href="#">GitHub</a>
-              <a href="#">Report</a>
-              <a href="#">Demo</a>
-              <a href="#">Details</a>
+              <a href="https://github.com/Demii-7/vision-based-autonomous-navigation" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
+          </div>
+        </article>
+        <article class="content-card project-card">
+          <div class="project-content">
+            <p class="project-category">COMPUTER VISION · IN PROGRESS</p>
+            <h3 class="project-title">Reproducing DSPose (IEEE TVCG 2026)</h3>
+            <p class="project-description">A stage-by-stage re-implementation of a 6-DoF camera pose estimation method built on 6DGS, with each stage checked against the paper's ablation table using an independent scorer.</p>
+            <ul class="tag-list project-tags" aria-label="Project technologies">
+              <li>PyTorch</li>
+              <li>3D Gaussian Splatting</li>
+              <li>CUDA</li>
+            </ul>
+          </div>
+        </article>
+        <article class="content-card project-card">
+          <div class="project-content">
+            <p class="project-category">EMBEDDED SYSTEMS</p>
+            <h3 class="project-title">ESP32 Off-Grid Environmental Monitoring Platform</h3>
+            <p class="project-description">Custom PCB in Altium for power regulation and sensing, embedded C++ firmware for sensor acquisition, and hardware bring-up and debugging.</p>
+            <ul class="tag-list project-tags" aria-label="Project technologies">
+              <li>ESP32</li>
+              <li>C++</li>
+              <li>Altium</li>
+            </ul>
           </div>
         </article>
       </div>
@@ -227,7 +262,23 @@
       </div>
 
       <div class="experience-list">
-        <article class="experience-item experience-item-featured" aria-labelledby="experience-ugsrp-title">
+        <article class="experience-item experience-item-featured" aria-labelledby="experience-is-title">
+          <div class="experience-meta">
+            <p class="experience-period">Fall 2026</p>
+            <p class="experience-location">Abu Dhabi / remote</p>
+          </div>
+          <div class="experience-content">
+            <p class="experience-label">Research</p>
+            <h3 id="experience-is-title">Independent Study: Multi-UAV Coordination on AERPAW</h3>
+            <p class="experience-org">NYU Tandon School of Engineering · Prof. Fraida Fund</p>
+            <ul class="bullet-list experience-bullets">
+              <li>Building an AERPAW–Aerostack2 adapter so the ROS 2 autonomy framework can control UAVs on the AERPAW wireless testbed.</li>
+              <li>Set up a Dockerized Aerostack2 + MAVROS environment, flew an emulated ArduPilot UAV through ROS 2, and implemented the C++ platform layer and sensor relay.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item" aria-labelledby="experience-ugsrp-title">
           <div class="experience-meta">
             <p class="experience-period">Summer 2026</p>
             <p class="experience-location">New York, NY</p>
@@ -248,7 +299,7 @@
 
         <article class="experience-item" aria-labelledby="experience-engineering-tutor-title">
           <div class="experience-meta">
-            <p class="experience-period">Date not provided</p>
+            <p class="experience-period">2023 – Present</p>
           </div>
           <div class="experience-content">
             <h3 id="experience-engineering-tutor-title">Engineering Peer Tutor</h3>
@@ -262,7 +313,7 @@
 
         <article class="experience-item" aria-labelledby="experience-foundation-tutor-title">
           <div class="experience-meta">
-            <p class="experience-period">Date not provided</p>
+            <p class="experience-period">2023 – Present</p>
           </div>
           <div class="experience-content">
             <h3 id="experience-foundation-tutor-title">Foundation of Science Peer Tutor</h3>
@@ -276,7 +327,7 @@
 
         <article class="experience-item" aria-labelledby="experience-physics-teacher-title">
           <div class="experience-meta">
-            <p class="experience-period">Date not provided</p>
+            <p class="experience-period">Oct 2022 – Aug 2023</p>
             <p class="experience-location">Jamaica</p>
           </div>
           <div class="experience-content">
@@ -302,7 +353,7 @@
           <div class="education-primary">
             <h3 id="education-nyuad-title">New York University Abu Dhabi</h3>
             <p class="education-degree">B.S. Electrical Engineering</p>
-            <p class="education-meta">Senior · Abu Dhabi, UAE</p>
+            <p class="education-meta">GPA 3.76 · Graduating May 2027 · Abu Dhabi, UAE</p>
           </div>
 
           <div class="education-secondary">
@@ -314,7 +365,9 @@
             <div class="education-areas" aria-labelledby="education-areas-title">
               <p class="education-areas-title" id="education-areas-title">Relevant areas</p>
               <ul class="tag-list education-tags" aria-label="Relevant academic areas">
-                <li>Control</li>
+                <li>Robotics</li>
+                <li>Robot Vision</li>
+                <li>Feedback Control</li>
                 <li>Signal Processing</li>
                 <li>Digital Systems</li>
                 <li>Embedded Systems</li>
@@ -334,6 +387,19 @@
       </div>
 
       <div class="skills-grid">
+        <article class="skill-group" aria-labelledby="skills-robotics-title">
+          <div class="skill-group-header">
+            <h3 id="skills-robotics-title">Robotics</h3>
+          </div>
+          <ul class="skill-list" aria-label="Robotics skills">
+            <li class="skill-item"><span>ROS 2</span></li>
+            <li class="skill-item"><span>Docker</span></li>
+            <li class="skill-item"><span>NVIDIA Jetson</span></li>
+            <li class="skill-item"><span>MAVROS / ArduPilot</span></li>
+            <li class="skill-item"><span>OpenCV</span></li>
+          </ul>
+        </article>
+
         <article class="skill-group" aria-labelledby="skills-programming-title">
           <div class="skill-group-header">
             <h3 id="skills-programming-title">Programming</h3>
